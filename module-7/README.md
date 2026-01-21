@@ -17,7 +17,9 @@
 > **Navegación** → Ejercicio 7.17 → Carpeta llamada **"bloglist/frontend"**.  
 > **Comentarios** → Ejercicio 7.18, 7.19 → Carpetas: **"bloglist/backend"** y **"bloglist/frontend"**.   
 > **Estilos** → Ejercicios 7.20, 7.21 → Carpeta llamada **"bloglist/frontend"**.   
-> La carpeta llamada **"imagenes"** contiene únicamente las imágenes que se muestran en este archivo README.md.  
+> La carpeta llamada **"assets"** contiene únicamente las imágenes que se muestran en este archivo README.md.  
+
+![Módulo 7](../assets/parte-7.png)  
 
 # Ejercicios 7.1. - 7.3.
 

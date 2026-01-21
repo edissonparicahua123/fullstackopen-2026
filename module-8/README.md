@@ -26,7 +26,9 @@
 > **Suscripciones - servidor** → Ejercicio 8.23 → Carpeta llamada **"biblioteca-backend"**.   
 > **Suscripciones - cliente** → Ejercicios 8.24, 8.25 → Carpeta llamada **"library-frontend"**.  
 > **n + 1** → Ejercicio 8.26 → Carpeta llamada **"biblioteca-backend"**.     
-> La carpeta llamada **"imagenes"** contiene únicamente las imágenes que se muestran en este archivo README.md. 
+> La carpeta llamada **"assets"** contiene únicamente las imágenes que se muestran en este archivo README.md. 
+
+![Módulo 8](../assets/parte-8.png) 
 
 # Ejercicios 8.1. - 8.7
 

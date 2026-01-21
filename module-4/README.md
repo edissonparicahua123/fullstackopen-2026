@@ -4,7 +4,9 @@
 ---
 
 > [!IMPORTANT]
-> La carpeta llamada **"imagenes"** contiene únicamente las imágenes que se muestran en este archivo README.md.  
+> La carpeta llamada **"assets"** contiene únicamente las imágenes que se muestran en este archivo README.md.  
+
+![Módulo 4](../assets/parte-4.png)  
 
 # Ejercicios 4.1. - 4.2.
 

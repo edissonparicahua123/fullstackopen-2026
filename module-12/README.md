@@ -10,7 +10,9 @@
 > Carpeta llamada **"todo-backend"** → Ejercicios **12.5, 12.6, 12.7, 12.9, 12.10, 12.12, 12.16**.  
 > Carpeta llamada **"todo-frontend"** → Ejercicios **12.13, 12.14, 12.15, 12.20**.  
 > Ejercicios **12.21 y 12.22** → Dentro de la carpeta **/module-7/bloglist** y sus subcarpetas **"/backend"** y **"/frontend"**.      
-> La carpeta llamada **"imagenes"** contiene únicamente las imágenes que se muestran en este archivo README.md.  
+> La carpeta llamada **"assets"** contiene únicamente las imágenes que se muestran en este archivo README.md.  
+
+![Módulo 12](../assets/parte-12.png)  
 
 # Ejercicio 12.1
 

@@ -21,6 +21,8 @@
 > **Patientor** → Ejercicios 9.20, 9.21, 9.22, 9.23, 9.24, 9.25, 9.26, 9.27, 9.28, 9.29 → Carpetas: **"patientor/backend" y "patientor/frontend"**.    
 > La carpeta llamada **"assets"** contiene únicamente las imágenes que se muestran en este archivo README.md. 
 
+![Módulo 9](../assets/parte-9.png) 
+
 # Ejercicios 9.1. - 9.3.
 
 **setup**  

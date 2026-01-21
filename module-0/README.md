@@ -3,6 +3,8 @@
 📅 **Año:** 2026
 ---
 
+![Módulo 0](../assets/parte-0.png)
+
 # Ejercicios 0.1. - 0.6.
 
 ## 0.1: HTML

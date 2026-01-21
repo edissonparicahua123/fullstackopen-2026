@@ -15,6 +15,8 @@
 > La carpeta llamada **"assets"** contiene únicamente las imágenes que se muestran en este archivo README.md.  
 
 
+![Módulo 3](../assets/parte-3.png)
+
 # Ejercicios 3.1-3.6.
 
 **NB**: Se recomienda hacer todos los ejercicios de esta parte en un nuevo repositorio de git y colocar tu código fuente directamente en la raíz del repositorio. De lo contrario, tendrás problemas en el ejercicio 3.10.
