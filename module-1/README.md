@@ -1,3 +1,8 @@
+# 🚀 Módulo 1: Introducción a React
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]
 > **Información del Curso** → Ejercicios 1.1, 1.2, 1.3, 1.4, 1.5 → Carpeta llamada **"info-curso"**.  
 > **unicafe** → Ejercicios 1.6, 1.7, 1.8, 1.9, 1.10, 1.11* →  **"unicafe"**.  
@@ -373,4 +378,8 @@ El uso de un array podría ser la opción más sencilla en este caso. Buscar en 
 Ahora implementa la versión final de la aplicación que muestra la anécdota con el mayor número de votos  
 <img src="./assets/anecdotes-p3.png" alt="anecdotes paso 3">  
 Si varias anécdotas empatan en el primer lugar, es suficiente con solo mostrar una de ellas.
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

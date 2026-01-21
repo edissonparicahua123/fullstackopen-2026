@@ -1,3 +1,8 @@
+# 🚀 Módulo 4: Testing y Autenticación
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]
 > La carpeta llamada **"imagenes"** contiene únicamente las imágenes que se muestran en este archivo README.md.  
 
@@ -373,4 +378,8 @@ router.post('/', middleware.userExtractor, async (request, response) => {
 
 Después de agregar la autenticación basada en token, las pruebas para agregar un nuevo blog se rompieron. Arréglalas. También escribe una nueva prueba para asegurarte de que la adición de un blog falla con el código de estado adecuado _401 Unauthorized_ si no se proporciona un token.  
 [Esto](https://github.com/forwardemail/supertest/issues/398) probablemente sea útil al hacer la corrección.
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

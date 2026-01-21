@@ -1,3 +1,8 @@
+# 🚀 Módulo 0: Fundamentos Web
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 # Ejercicios 0.1. - 0.6.
 
 ## 0.1: HTML
@@ -64,4 +69,8 @@ Crea un diagrama que describa la situación en la que el usuario accede a la ver
 
 Crea un diagrama que represente la situación en la que el usuario crea una nueva nota utilizando la versión de una sola página de la aplicación.  
 Este fue el último ejercicio, y es hora de enviar tus respuestas a GitHub y marcar los ejercicios como hechos en el [sistema de envío de ejercicios](https://studies.cs.helsinki.fi/stats/courses/fullstackopen).
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

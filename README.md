@@ -1,44 +1,44 @@
-# 🚀 Edisson's Full Stack Journey
+# 🚀 El Viaje Full Stack de Edisson
 
-Welcome to my full stack engineering portfolio! This repository tracks my progress through the deep dive into modern web development, covering everything from React and Node.js to GraphQL and CI/CD pipelines.
+¡Bienvenido a mi portafolio de ingeniería Full Stack! Este repositorio documenta mi progreso y aprendizaje profundo en el desarrollo web moderno, abarcando desde React y Node.js hasta GraphQL y pipelines CI/CD.
 
-## 🛠️ Stack & Technologies
+## 🛠️ Stack y Tecnologías
 
-| Frontend | Backend | DevOps & Testing |
+| Frontend | Backend | DevOps y Testing |
 |----------|---------|------------------|
 | React, React Native | Node.js, Express | GitHub Actions |
 | Redux, Context API | MongoDB, PostgreSQL | Jest, Playwright |
 | TypeScript | GraphQL, Apollo | Docker |
 
-## 📂 Modules & Progress
+## 📂 Módulos y Progreso
 
-Here is a breakdown of the modules completed during this journey:
+Aquí hay un desglose de los módulos completados durante este viaje de aprendizaje:
 
-### 🔹 Foundations
-- **[Module 0: Web Fundamentals](./module-0)** - Architecture & Protocols
-- **[Module 1: React Intro](./module-1)** - Components & Props
-- **[Module 2: Communicating with Server](./module-2)** - Rendering Collections & Forms
+### 🔹 Fundamentos
+- **[Módulo 0: Fundamentos Web](./module-0)** - Arquitectura y Protocolos
+- **[Módulo 1: Introducción a React](./module-1)** - Componentes y Props
+- **[Módulo 2: Comunicación con el Servidor](./module-2)** - Renderizado de Colecciones y Formularios
 
-### 🔹 Backend Development
-- **[Module 3: Node.js & Express](./module-3)** - RESTful APIs
-- **[Module 4: Testing & Auth](./module-4)** - Unit Testing, Integration Testing, User Auth
+### 🔹 Desarrollo Backend
+- **[Módulo 3: Node.js y Express](./module-3)** - APIs RESTful
+- **[Módulo 4: Testing y Autenticación](./module-4)** - Unit Testing, Integration Testing, Auth de Usuarios
 
-### 🔹 Advanced Frontend
-- **[Module 5: Testing React Apps](./module-5)** - E2E Testing with Playwright
-- **[Module 6: State Management](./module-6)** - Redux, React Query
-- **[Module 7: React Router & Webpack](./module-7)** - Navigation, Custom Hooks, Styling
+### 🔹 Frontend Avanzado
+- **[Módulo 5: Testing de Apps React](./module-5)** - Testing E2E con Playwright
+- **[Módulo 6: Gestión de Estado](./module-6)** - Redux, React Query
+- **[Módulo 7: React Router y Webpack](./module-7)** - Navegación, Custom Hooks, Estilos
 
-### 🔹 Modern Graph Data
-- **[Module 8: GraphQL](./module-8)** - Apollo Server & Client
+### 🔹 Datos Gráficos Modernos
+- **[Módulo 8: GraphQL](./module-8)** - Apollo Server y Client
 
-### 🔹 Type Safety
-- **[Module 9: TypeScript](./module-9)** - Casting, Interfaces, Typing React/Express
+### 🔹 Tipado Estático
+- **[Módulo 9: TypeScript](./module-9)** - Casting, Interfaces, Tipado en React/Express
 
-### 🔹 Native & Containerization
-- **[Module 10: React Native](./module-10)** - Building Mobile Apps
-- **[Module 12: Containers](./module-12)** - Docker & Orchestration
-- **[Module 13: Relational Databases](./module-13)** - PostgreSQL & Join Queries
+### 🔹 Nativo y Contenedores
+- **[Módulo 10: React Native](./module-10)** - Construcción de Apps Móviles
+- **[Módulo 12: Contenedores](./module-12)** - Docker y Orquestación
+- **[Módulo 13: Bases de Datos Relacionales](./module-13)** - PostgreSQL y Consultas Join
 
 ---
-*Built with ❤️ by [Edisson Ronald Paricahua Calla](https://github.com/edissonrpc)*
+*Desarrollado con ❤️ por [Edisson Ronald Paricahua Calla](https://github.com/edissonparicahua123)*
 

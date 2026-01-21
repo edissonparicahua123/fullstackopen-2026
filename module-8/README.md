@@ -1,3 +1,8 @@
+# 🚀 Módulo 8: GraphQL
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]  
 > **El número de libros y autores** → Ejercicio 8.1 → Carpeta llamada **"biblioteca-backend"**.         
 > **Todos los libros** → Ejercicio 8.2 → Carpeta llamada **"biblioteca-backend"**.   
@@ -482,4 +487,8 @@ query {
   }
 }
 ```
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

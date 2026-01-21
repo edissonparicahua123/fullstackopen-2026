@@ -1,3 +1,8 @@
+# 🚀 Módulo 7: React Router y Webpack
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]   
 > **Anécdotas Enrutadas** → Ejercicios 7.1, 7.2, 7.3 → Carpeta llamada **"routed-anecdotes"**.    
 > **Anécdotas y Hooks** → Ejercicios 7.4, 7.5, 7.6 → Carpeta llamada **"routed-anecdotes"**.    
@@ -16,13 +21,7 @@
 
 # Ejercicios 7.1. - 7.3.
 
-Volvamos a trabajar con anécdotas. Utiliza la aplicación de anécdotas sin redux que se encuentra en el repositorio https://github.com/fullstack-hy2020/routed-anecdotes como punto de partida para los ejercicios.  
-Si clonas el proyecto en un repositorio de git existente, recuerda _eliminar la configuración de git de la aplicación clonada_:
-
-```bash
-cd routed-anecdotes   // primero vé al directorio del repositorio clonado
-rm -rf .git
-```
+Volvamos a trabajar con anécdotas. Utiliza la aplicación de anécdotas sin redux que se encuentra en la carpeta `routed-anecdotes` como punto de partida para los ejercicios.
 
 La aplicación se inicia de la forma habitual, pero primero debes instalar sus dependencias:
 
@@ -145,7 +144,7 @@ Si hiciéramos esto, perderíamos gran parte del beneficio proporcionado por el 
 ## 7.7: Hook de País
 
 Volvamos a los ejercicios [2.18-20](https://fullstackopen.com/es/part2/agregar_estilos_a_la_aplicacion_react#ejercicios-2-18-2-20).  
-Utilza el código de https://github.com/fullstack-hy2020/country-hook como punto de partida.  
+Utilza el código del proyecto `country-hook` como punto de partida.  
 La aplicación se puede utilizar para buscar detalles de países desde la interfaz https://studies.cs.helsinki.fi/restcountries/. Si se encuentra a un país, se muestran sus detalles:  
 <img src="./assets/hook_pais_busqueda_correcta.png" alt="Hook de País, al encontrarse un país, se muestran sus detalles">  
 Si no se encuentra ningún país, se le muestra un mensaje al usuario  
@@ -192,7 +191,7 @@ export default { getAll, create, update, setToken };
 
 Notamos que el código de ninguna manera es especifico al hecho de que nuestra aplicación gestiona notas. Excluyendo el valor de la variable `baseUrl`, el mismo código podría reutilizarse en la aplicación de publicación de blogs para tratar la comunicación con el backend.  
 Extrae el código para comunicarse con el backend en su propio hook `useResource`. Es suficiente implementar la búsqueda de todos los recursos y la creación de un nuevo recurso.  
-Puedes hacer el ejercicio en el proyecto que se encuentra en el repositorio https://github.com/fullstack-hy2020/ultimate-hooks. El componente _App_ del proyecto es el siguiente:
+Puedes hacer el ejercicio en el proyecto que se encuentra en la carpeta `ultimate-hooks`. El componente _App_ del proyecto es el siguiente:
 
 ```jsx
 const App = () => {
@@ -398,4 +397,8 @@ Mejora la apariencia de tu aplicación aplicando uno de los métodos que se mues
 ## 7.21: Estilos, paso 2
 
 Puedes marcar este ejercicio como finalizado si utilizas una hora o más para darle estilos a tu aplicación.
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

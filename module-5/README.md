@@ -1,3 +1,8 @@
+# 🚀 Módulo 5: Testing de Apps React
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]
 > **Frontend de la Lista de Blogs** → Ejercicios 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 5.10, 5.11, 5.12 → Carpeta llamada **"bloglist-frontend"**.     
 > **Pruebas de Listas de Blogs** → Ejercicios 5.13, 5.14, 5.15, 5.16 → Carpeta llamada **"bloglist-frontend"**.    
@@ -423,4 +428,8 @@ cy.get(".blog").eq(1).should("contain", "The title with the second most likes");
 ```
 
 Ten en cuenta que podrías terminar teniendo problemas si haces clic en el botón "Like" muchas veces seguidas. Puede ser que Cypress haga clic tan rápido que no tenga tiempo de actualizar el estado de la aplicación entre los clics. Una solución para esto es esperar a que se actualice la cantidad de Likes entre todos los clics.
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

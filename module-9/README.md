@@ -1,3 +1,8 @@
+# 🚀 Módulo 9: TypeScript
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]  
 > **Índice de masa corporal** → Ejercicio 9.1 → Carpeta llamada **"servicios-de-salud"**.         
 > **Calculadora de ejercicio** → Ejercicio 9.2 → Carpeta llamada **"servicios-de-salud"**.   
@@ -248,7 +253,7 @@ Ten en cuenta que debes tener una configuración correcta para poder acceder al 
 
 **Antes de comenzar los ejercicios**  
 Para este conjunto de ejercicios, desarrollaras un backend para un proyecto existente llamado **Patientor**, que es una aplicación simple de registros médicos para doctores que manejan diagnósticos e información básica de la salud de sus pacientes.  
-El [frontend](https://github.com/fullstack-hy2020/patientor) ya ha sido creado por expertos externos y tu tarea es crear un backend para darle soporte al código existente.
+El frontend ya ha sido creado por expertos externos y tu tarea es crear un backend para darle soporte al código existente.
 
 ## ADVERTENCIA
 
@@ -268,7 +273,7 @@ El proyecto debería poder ejecutarse con scripts npm, tanto en modo de desarrol
 
 ## 9.9: Patientor backend, paso 2
 
-Haz un fork y clona el proyecto [patientor](https://github.com/fullstack-hy2020/patientor). Inicia el proyecto con la ayuda del archivo README.  
+Utiliza el proyecto base `patientor` que se encuentra en la carpeta correspondiente. Inicia el proyecto con la ayuda del archivo README.  
 Deberías poder usar el frontend sin un backend que funcione.  
 Asegúrate de que el backend responda a la solicitud de ping que el `frontend` ha realizado al inicio. Verifica la herramienta para desarrolladores para asegurarte de que realmente funciona:
 <img src="./assets/patientor-back-sol-ping.png" alt="Backend no responde a la solicitud de ping">  
@@ -276,7 +281,7 @@ Es posible que también quieras echarle un vistazo a la pestaña `console`. Si a
 
 # Ejercicios 9.10. - 9.11.
 
-De manera similar al servicio de vuelo de Ilari, no usamos una base de datos real en nuestra aplicación, sino que usamos datos codificados, es decir, en los archivos [diagnoses.ts](https://github.com/fullstack-hy2020/misc/blob/master/diagnoses.ts) y [patients.ts](https://github.com/fullstack-hy2020/misc/blob/master/patients.ts). Obten los archivos y guárdalos en un directorio llamado data en tu proyecto. Todas la modificaciones de datos se pueden realizar en la memoria de ejecución, por lo que durante esta parte `no es necesario escribir a un archivo`.
+De manera similar al servicio de vuelo de Ilari, no usamos una base de datos real en nuestra aplicación, sino que usamos datos codificados, es decir, en los archivos `diagnoses.ts` y `patients.ts`. Obten los archivos y guárdalos en un directorio llamado data en tu proyecto. Todas la modificaciones de datos se pueden realizar en la memoria de ejecución, por lo que durante esta parte `no es necesario escribir a un archivo`.
 
 ## 9.10: Patientor backend, paso 3
 
@@ -475,7 +480,7 @@ El resultado podría verse así:
 
 # Ejercicios 9.16 - 9.19
 
-Ahora construyamos un frontend para la aplicación de diarios de vuelo de Ilari que fue desarrollada [en la sección anterior](https://fullstackopen.com/es/part9/tipando_una_aplicacion_express). El código fuente del backend puede encontrarse en [este repositorio de GitHub](https://github.com/fullstack-hy2020/flight-diary).
+Ahora construyamos un frontend para la aplicación de diarios de vuelo de Ilari que fue desarrollada [en la sección anterior](https://fullstackopen.com/es/part9/tipando_una_aplicacion_express). El código fuente del backend puede encontrarse en la carpeta del proyecto.
 
 ## Ejercicio 9.16
 
@@ -615,4 +620,8 @@ Mejora el formulario de creación de entradas para que sea más difícil entrar 
 Tu formulario mejorado podría verse de esta manera:  
 <img src="./assets/formulario-mejorado.png" alt="Formulario mejorado">  
 Los códigos de diagnóstico ahora se configuran con el elemento de Material UI [multiple select](https://mui.com/material-ui/react-select/#multiple-select) y las fechas con el elemento [Input](https://mui.com/material-ui/api/input/) con el tipo [date](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date).
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

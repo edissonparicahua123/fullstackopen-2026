@@ -1,5 +1,10 @@
+# 🚀 Módulo 3: Node.js y Express
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]   
-> La resolución de TODOS los ejercicios de esta parte, que menciono a continuación, están en el siguiente repositorio: [fullstackopen-2026-module-3](https://github.com/edissonrpc/fullstackopen-2026-module-3).  
+> La resolución de TODOS los ejercicios de esta parte, que menciono a continuación, están en el siguiente repositorio: [fullstackopen-2026-module-3](https://github.com/edissonparicahua123/fullstackopen-2026-module-3).  
 > - **Backend de la Agenda Telefónica** → Ejercicios 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8*, 3.9, 3.10.  
 > - **Agenda Telefónica Full Stack** → Ejercicio 3.11.  
 > - **Base de datos de línea de comandos** → Ejercicio 3.12.  
@@ -281,4 +286,8 @@ NO debes desplegar el frontend directamente en ninguna etapa de esta parte. Es s
 ## 3.22: Configuración de Lint
 
 Agrega ESlint a tu aplicación y corrige todas las advertencias.
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

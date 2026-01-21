@@ -1,3 +1,8 @@
+# 🚀 Módulo 6: Gestión de Estado (Redux)
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]
 > **Unicafe Revisitado** → Ejercicios 6.1, 6.2 → Carpeta llamada **"unicafe-redux"**.       
 > **Anécdotas** → Ejercicios 6.3, 6.4, 6.5, 6.6, 6.7, 6.8 → Carpeta llamada **"redux-anecdotes"**.   
@@ -365,4 +370,8 @@ La notificación se muestra durante cinco segundos.
 Como se indicó en el ejercicio 6.21, el servidor requiere que el contenido de la anécdota a agregar tenga al menos 5 caracteres de longitud. Ahora implementa el manejo de errores para la inserción. En la práctica, es suficiente mostrar una notificación al usuario en caso de una solicitud POST fallida:  
 <img src="./assets/ejercicio-624.png" alt="El mensaje indica que la entrada debe tener un mínimo de 5 caracteres">  
 La condición de error debe manejarse en la función de callback registrada para ello, consulta [aquí](https://tanstack.com/query/latest/docs/framework/react/reference/useMutation) cómo registrar una función.
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

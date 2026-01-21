@@ -1,5 +1,10 @@
+# 🚀 Módulo 10: React Native
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]  
-> La resolución de **todos los ejercicios de esta parte (del 10.1 al 10.27)** se encuentra en el siguiente repositorio: [rate-repository-app](https://github.com/edissonrpc/rate-repository-app).  
+> La resolución de **todos los ejercicios de esta parte (del 10.1 al 10.27)** se encuentra en el siguiente repositorio: [rate-repository-app](https://github.com/edissonparicahua123/rate-repository-app).  
 > La carpeta llamada **"imagenes"** contiene únicamente las imágenes que se muestran en este archivo README.md.
 
 # Ejercicio 10.1: inicialización de la aplicación
@@ -769,4 +774,8 @@ Al presionar el botón delete debe seguir una alerta de confirmación. Si el usu
 Aquí está la alerta de confirmación que debería aparecer una vez que el usuario presione el botón delete:    
 <img src="./assets/alerta-eliminar.png" alt="Alerta de confirmación al presionar el botón delete">    
 Puede eliminar una revisión mediante la mutación `deleteReview`. Esta mutación tiene un solo argumento, que es el id de la revisión que se eliminará. Una vez realizada la mutación, la forma más sencilla de actualizar la consulta de la lista de revisión es llamar a la función [refetch](https://www.apollographql.com/docs/react/data/queries#refetching).
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

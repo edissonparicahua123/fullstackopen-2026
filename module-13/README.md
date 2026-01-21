@@ -1,3 +1,8 @@
+# 🚀 Módulo 13: Bases de Datos Relacionales
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 # Ejercicios 13.1.-13.3.
 
 En las tareas de esta sección, construiremos un backend de aplicación de blog similar a las tareas en la [sección 4](https://fullstackopen.com/es/part4), que debería ser compatible con el frontend en la [sección 5](https://fullstackopen.com/es/part5) excepto por manejo de errores. También agregaremos varias características al backend que el frontend en la sección 5 no sabrá cómo usar.
@@ -323,4 +328,8 @@ Tenga en cuenta que las acciones que requieren inicio de sesión no deberían te
 También puede optar por usar alguna biblioteca npm especialmente diseñada para manejar las sesiones.
 
 Realice los cambios de base de datos necesarios para esta tarea mediante migraciones.
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

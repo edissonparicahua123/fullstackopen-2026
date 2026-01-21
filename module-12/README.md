@@ -1,3 +1,8 @@
+# 🚀 Módulo 12: Contenedores (Docker)
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]       
 > Carpeta llamada **"/part12-containers-applications"** → Ejercicio **12.1**.  
 > Carpeta llamada **"script-answers"** → Ejercicios **12.2, 12.3, 12.4, 12.8, 12.11**.  
@@ -489,6 +494,11 @@ Termina esta parte creando una _configuración de producción_ en contenedores d
     ├── nginx.dev.conf
     ├── nginx.conf
     ├── docker-compose.dev.yml
+    ├── docker-compose.dev.yml
     └── docker-compose.yml
 ```
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

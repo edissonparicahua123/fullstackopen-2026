@@ -1,3 +1,8 @@
+# 🚀 Módulo 2: Comunicación con el Servidor
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+📅 **Año:** 2026
+---
+
 > [!IMPORTANT]
 > **Información del curso** → Ejercicios 2.1, 2.2, 2.3, 2.4, 2.5 → Carpeta llamada **"info-curso"**.  
 > **La Agenda Telefónica** → Ejercicios 2.6, 2.7, 2.8, 2.9*, 2.10, 2.11, 2.12, 2.13, 2.14, 2.15*, 2.16, 2.17* → Carpeta llamada **agenda-telefonica**.  
@@ -441,4 +446,8 @@ const api_key = import.meta.env.VITE_SOME_KEY
 ```
 
 Ten en cuenta que deberás reiniciar el servidor para aplicar los cambios.
+
+---
+💡 *Este módulo es parte del mi camino en el Full Stack Open.*
+[⬅️ Volver al Portafolio Principal](../README.md)
 

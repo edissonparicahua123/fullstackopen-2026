@@ -2,13 +2,13 @@
   "name": "module-4",
   "version": "1.0.0",
   "description": "",
-  "homepage": "https://github.com/edissonrpc/fullstackopen-2026/tree/main#readme",
+  "homepage": "https://github.com/edissonparicahua123/fullstackopen-2026/tree/main#readme",
   "bugs": {
-    "url": "https://github.com/edissonrpc/fullstackopen-2026/issues"
+    "url": "https://github.com/edissonparicahua123/fullstackopen-2026/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/edissonrpc/fullstackopen-2026.git#main"
+    "url": "git+https://github.com/edissonparicahua123/fullstackopen-2026.git#main"
   },
   "license": "MIT",
   "author": "Edisson Ronald Paricahua Calla",
