@@ -1,5 +1,5 @@
 # 🚀 Módulo 2: Comunicación con el Servidor
-👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonparicahua123](https://github.com/edissonparicahua123))
 📅 **Año:** 2026
 ---
 

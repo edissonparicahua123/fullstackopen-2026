@@ -1,5 +1,5 @@
 # 🚀 Módulo 8: GraphQL
-👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonparicahua123](https://github.com/edissonparicahua123))
 📅 **Año:** 2026
 ---
 
@@ -30,7 +30,7 @@
 
 # Ejercicios 8.1. - 8.7
 
-A través de los ejercicios, implementaremos un backend GraphQL para una pequeña biblioteca. Comience con [este archivo](https://github.com/fullstack-hy2020/misc/blob/master/library-backend.js). ¡Recuerde `npm init` e instalar dependencias!  
+A través de los ejercicios, implementaremos un backend GraphQL para una pequeña biblioteca. El backend se desarrolló tomando como base la estructura sugerida en el curso. ¡Recuerde `npm init` e instalar dependencias!  
 Tenga en cuenta que el código no funciona inicialmente porque la definición del esquema no está completa.
 
 ## 8.1: El número de libros y autores
@@ -301,7 +301,7 @@ Si el autor no está en el sistema, se devuelve null:
 # Ejercicios 8.8. - 8.12
 
 A través de estos ejercicios, implementaremos una interfaz para la librería GraphQL.  
-Tome [este proyecto](https://github.com/fullstack-hy2020/library-frontend) para comenzar su aplicación.  
+El frontend utiliza la estructura base recomendada para comenzar su aplicación.  
 Puede implementar su aplicación usando los componentes de apoyo de renderizado _Query_ y _Mutation_ del Apollo Client, o usando los ganchos proporcionados por Apollo Client 3.0 versión beta.
 
 ## 8.8: Vista de autores
@@ -340,7 +340,7 @@ Los siguientes ejercicios probablemente rompan su frontend. No se preocupe por e
 
 ## 8.13: Base de datos, parte 1
 
-Cambie la aplicación de la biblioteca para que guarde los datos en una base de datos. Puede encontrar el _esquema de mongoose_ para libros y autores desde [aquí](https://github.com/fullstack-hy2020/misc/blob/master/library-schema.md).  
+Cambie la aplicación de la biblioteca para que guarde los datos en una base de datos. Puede encontrar el _esquema de mongoose_ para libros y autores basado en el esquema de Mongoose del curso.  
 Cambiemos un poco el esquema de graphql del libro
 
 ```graphql

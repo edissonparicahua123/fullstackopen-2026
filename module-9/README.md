@@ -1,5 +1,5 @@
 # 🚀 Módulo 9: TypeScript
-👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonparicahua123](https://github.com/edissonparicahua123))
 📅 **Año:** 2026
 ---
 
@@ -19,7 +19,7 @@
 > **9.18** → Ejercicio 9.18 → Carpeta llamada **"diario-de-vuelo/frontend"**.  
 > **9.19** → Ejercicio 9.19 → Carpeta llamada **"diario-de-vuelo/frontend"**.  
 > **Patientor** → Ejercicios 9.20, 9.21, 9.22, 9.23, 9.24, 9.25, 9.26, 9.27, 9.28, 9.29 → Carpetas: **"patientor/backend" y "patientor/frontend"**.    
-> La carpeta llamada **"imagenes"** contiene únicamente las imágenes que se muestran en este archivo README.md. 
+> La carpeta llamada **"assets"** contiene únicamente las imágenes que se muestran en este archivo README.md. 
 
 # Ejercicios 9.1. - 9.3.
 

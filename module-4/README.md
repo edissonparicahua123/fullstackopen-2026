@@ -1,5 +1,5 @@
 # 🚀 Módulo 4: Testing y Autenticación
-👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonparicahua123](https://github.com/edissonparicahua123))
 📅 **Año:** 2026
 ---
 
@@ -126,7 +126,7 @@ describe("total likes", () => {
 });
 ```
 
-Si definir tu propia lista de datos de prueba de blogs es demasiado trabajo, puedes usar la lista ya hecha [aquí](https://github.com/fullstack-hy2020/misc/blob/master/blogs_for_test.md).  
+Si definir tu propia lista de datos de prueba de blogs es demasiado trabajo, se utiliza una lista predefinida de blogs para las pruebas.  
 Es probable que tengas problemas al escribir pruebas. Recuerda las cosas que aprendimos sobre [depuración](https://fullstackopen.com/es/part3/guardando_datos_en_mongo_db/#depuracion-en-aplicaciones-de-node) en la parte 3. Puedes imprimir cosas en la consola con **console.log** incluso durante la ejecución de la prueba.
 
 ## 4.5\*: Funciones Auxiliares y Pruebas Unitarias, paso 3

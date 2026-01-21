@@ -1,5 +1,5 @@
 # 🚀 Módulo 6: Gestión de Estado (Redux)
-👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonparicahua123](https://github.com/edissonparicahua123))
 📅 **Año:** 2026
 ---
 
@@ -14,7 +14,7 @@
 # Ejercicios 6.1.- 6.2.
 
 Hagamos una versión simplificada del ejercicio unicafe de la parte 1. Manejemos la administración del estado con Redux.  
-Puedes tomar el código de este repositorio https://github.com/fullstack-hy2020/unicafe-redux para la base de tu proyecto.  
+Este proyecto implementa la lógica de `unicafe-redux` como base.  
 _Comienza eliminando la configuración git del repositorio clonado e instalando dependencias_
 
 ```bash
@@ -117,7 +117,7 @@ Tu aplicación puede tener una apariencia modesta, nada más se necesitan 3 boto
 
 # Ejercicios 6.3. - 6.8.
 
-Hagamos una nueva versión de la aplicación de votación de anécdotas de la parte 1. Toma el proyecto de este repositorio https://github.com/fullstack-hy2020/redux-anecdotes como base de tu solución.  
+Hagamos una nueva versión de la aplicación de votación de anécdotas de la parte 1. Este proyecto utiliza la base de `redux-anecdotes` para la solución.  
 Si clonas el proyecto en un repositorio de git existente, _elimina la configuración de git de la aplicación clonada_:
 
 ```bash
@@ -278,7 +278,7 @@ Se recomienda crear [action creators](https://redux-toolkit.js.org/api/createSli
 ## 6.14 Anécdotas y el Backend, paso 1
 
 Cuando la aplicación se inicie, obtén las anécdotas del backend implementado usando json-server.  
-Como datos de backend iniciales, puedes usar, por ejemplo, [esto](https://github.com/fullstack-hy2020/misc/blob/master/anecdotes.json).
+Como datos de backend iniciales, se utiliza un archivo `anecdotes.json` estándar.
 
 ## 6.15 Anécdotas y el Backend, paso 2
 
@@ -320,7 +320,7 @@ Implementa el uso de esta notificación mejorada en tu aplicación.
 
 # Ejercicios 6.20. - 6.22.
 
-Ahora hagamos una nueva versión de la aplicación de anécdotas que use a la librería React Query. Usa [este proyecto](https://github.com/fullstack-hy2020/query-anecdotes) como punto de partida. El proyecto tiene un JSON Server instalado, la operación del cual se ha modificado ligeramente (revisa el archivo **server.js** para más detalles). Inicia el servidor con _npm run server_.
+Ahora hagamos una nueva versión de la aplicación de anécdotas que use a la librería React Query. Este proyecto utiliza `query-anecdotes` como punto de partida. El proyecto tiene un JSON Server instalado, la operación del cual se ha modificado ligeramente (revisa el archivo **server.js** para más detalles). Inicia el servidor con _npm run server_.
 
 ## Ejercicio 6.20
 

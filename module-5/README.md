@@ -1,5 +1,5 @@
 # 🚀 Módulo 5: Testing de Apps React
-👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonparicahua123](https://github.com/edissonparicahua123))
 📅 **Año:** 2026
 ---
 
@@ -11,7 +11,7 @@
 
 # Ejercicios 5.1. - 5.4.
 
-Ahora crearemos un frontend para el backend de la lista de blogs que creamos en la última parte. Puedes usar [esta aplicación](https://github.com/fullstack-hy2020/bloglist-frontend) de GitHub como base para tu solución. Debes conectar tu backend con un proxy como se muestra en [la parte 3](https://fullstackopen.com/es/part3/despliegue_de_la_aplicacion_a_internet#proxy).  
+Ahora crearemos un frontend para el backend de la lista de blogs que creamos en la última parte. Este proyecto sirve como base para la solución, conectando el backend con un proxy como se muestra en [la parte 3](https://fullstackopen.com/es/part3/despliegue_de_la_aplicacion_a_internet#proxy).  
 Es suficiente con enviar tu solución terminada. Puedes hacer un commit después de cada ejercicio, pero eso no es necesario.  
 Los primeros ejercicios revisan todo lo que hemos aprendido sobre React hasta ahora. Pueden ser un desafío, especialmente si tu backend está incompleto. Podría ser mejor usar el backend de la respuesta modelo de la parte 4.  
 Mientras realizas los ejercicios, recuerda todos los métodos de depuración de los que hemos hablado, especialmente mirar a la consola.  
@@ -19,11 +19,7 @@ Mientras realizas los ejercicios, recuerda todos los métodos de depuración de 
 
 ## 5.1: Frontend de la Lista de Blogs, paso 1
 
-Clona la aplicación de [GitHub](https://github.com/fullstack-hy2020/bloglist-frontend) con el comando:
-
-```bash
-git clone https://github.com/fullstack-hy2020/bloglist-frontend
-```
+El código base se encuentra en la carpeta `bloglist-frontend`.
 
 _Elimina la configuración de git de la aplicación clonada_
 

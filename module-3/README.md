@@ -1,10 +1,10 @@
 # 🚀 Módulo 3: Node.js y Express
-👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonparicahua123](https://github.com/edissonparicahua123))
 📅 **Año:** 2026
 ---
 
 > [!IMPORTANT]   
-> La resolución de TODOS los ejercicios de esta parte, que menciono a continuación, están en el siguiente repositorio: [fullstackopen-2026-module-3](https://github.com/edissonparicahua123/fullstackopen-2026-module-3).  
+> La resolución de TODOS los ejercicios de esta parte, que menciono a continuación, están en este directorio.  
 > - **Backend de la Agenda Telefónica** → Ejercicios 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8*, 3.9, 3.10.  
 > - **Agenda Telefónica Full Stack** → Ejercicio 3.11.  
 > - **Base de datos de línea de comandos** → Ejercicio 3.12.  
@@ -12,7 +12,7 @@
 > - **Desplegando el backend con base de datos en producción** → Ejercicio 3.21.  
 > - **Configuración de Lint** → Ejercicio 3.22.    
 >
-> La carpeta llamada **"imagenes"** contiene únicamente las imágenes que se muestran en este archivo README.md.  
+> La carpeta llamada **"assets"** contiene únicamente las imágenes que se muestran en este archivo README.md.  
 
 
 # Ejercicios 3.1-3.6.
@@ -136,7 +136,7 @@ NO deberás desplegar el frontend directamente en ninguna etapa de esta parte. S
 Genera un build de producción de tu frontend y agrégalo a la aplicación en Internet utilizando el método introducido en esta parte.  
 **NB**: Si usas Render, asegúrate de que el directorio _dist_ no esté ignorado por Git en el backend.  
 También, asegúrate de que el frontend aún funcione localmente (en modo de desarrollo cuando se inicia con el comando `npm run dev`).  
-Si encuentras problemas para que la aplicación funcione, asegúrate de que tu estructura de directorios coincida con la [aplicación de ejemplo](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-3).
+Si encuentras problemas para que la aplicación funcione, asegúrate de que tu estructura de directorios coincida con la estructura del proyecto.
 
 # Ejercicio 3.12.
 

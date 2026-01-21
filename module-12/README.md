@@ -1,5 +1,5 @@
 # 🚀 Módulo 12: Contenedores (Docker)
-👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonparicahua123](https://github.com/edissonparicahua123))
 📅 **Año:** 2026
 ---
 
@@ -24,7 +24,7 @@ Si solo has utilizado una interfaz gráfica de usuario y nunca has tocado, por e
 
 Paso 1: Lee el texto debajo del titulo "Advertencia".
 
-Paso 2: Descarga este [repositorio](https://github.com/fullstack-hy2020/part12-containers-applications) y conviértelo en tu repositorio de envío para esta parte del curso.
+Paso 2: Este módulo contiene la contenerización de las aplicaciones y conviértelo en tu repositorio de envío para esta parte del curso.
 
 Paso 3: Ejecuta _curl http://helsinki.fi_ y guarda el resultado en un archivo. Guarda el archivo en tu repositorio con el nombre _script-answers/exercise12_1.txt_. El directorio _script-answers_ ha sido creado en el paso anterior.
 

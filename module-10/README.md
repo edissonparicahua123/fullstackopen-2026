@@ -1,11 +1,11 @@
 # 🚀 Módulo 10: React Native
-👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonrpc](https://github.com/edissonparicahua123))
+👤 **Realizado por:** Edisson Ronald Paricahua Calla ([@edissonparicahua123](https://github.com/edissonparicahua123))
 📅 **Año:** 2026
 ---
 
 > [!IMPORTANT]  
-> La resolución de **todos los ejercicios de esta parte (del 10.1 al 10.27)** se encuentra en el siguiente repositorio: [rate-repository-app](https://github.com/edissonparicahua123/rate-repository-app).  
-> La carpeta llamada **"imagenes"** contiene únicamente las imágenes que se muestran en este archivo README.md.
+> La resolución de **todos los ejercicios de esta parte (del 10.1 al 10.27)** se encuentra integrada en este directorio.  
+> La carpeta llamada **"assets"** contiene únicamente las imágenes que se muestran en este archivo README.md.
 
 # Ejercicio 10.1: inicialización de la aplicación
 
@@ -248,7 +248,7 @@ No intente acceder a variables de entorno como `process.env.APOLLO_URI` fuera de
 
 ## Ejercicio 10.13: la mutación del formulario de inicio de sesión
 
-La implementación actual del formulario de inicio de sesión no procesa las credenciales de usuario enviadas. Hagamos algo al respecto en este ejercicio. Primero, lea la [documentación de autenticación](https://github.com/fullstack-hy2020/rate-repository-api#-authentication) del servidor rate-repository-api y pruebe las consultas proporcionadas en GraphQL Playground. Si la base de datos no tiene usuarios, puede completar la base de datos con algunos datos semilla. Las instrucciones para esto se pueden encontrar en la sección [Getting started](https://github.com/fullstack-hy2020/rate-repository-api#-getting-started) del README.
+La implementación actual del formulario de inicio de sesión no procesa las credenciales de usuario enviadas. Hagamos algo al respecto en este ejercicio. Primero, referencia a la [documentación de autenticación](https://github.com/fullstack-hy2020/rate-repository-api#-authentication) del servidor rate-repository-api y pruebe las consultas proporcionadas en GraphQL Playground. Si la base de datos no tiene usuarios, puede completar la base de datos con algunos datos semilla. Las instrucciones para esto se pueden encontrar en la sección [Getting started](https://github.com/fullstack-hy2020/rate-repository-api#-getting-started) del README de la API.
 
 Una vez que sepa cómo se supone que funcionan las consultas de autorización, cree un archivo `useSignIn.js` en el directorio _hooks_. En ese archivo, implemente un hook `useSignIn` que envíe la mutación `authenticate` usando el hook [useMutation](https://www.apollographql.com/docs/react/api/react/useMutation). Tenga en cuenta que la mutación `authenticate` tiene un _único argumento_ llamado `credentials`, que es de tipo `AuthenticateInput`. Este [tipo de entrada](https://www.graphql-js.org/docs/mutations-and-input-types/) contiene los campos `username` y `password`.
 
