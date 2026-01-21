@@ -11,7 +11,9 @@
 
 Inicialice su aplicación con la interfaz de línea de comandos de Expo y configure el entorno de desarrollo utilizando un emulador o la aplicación móvil de Expo. Se recomienda probar ambos y averiguar qué entorno de desarrollo es el más adecuado para usted. El nombre de la aplicación no es tan relevante. Puede, por ejemplo, usar _rate-repository-app_.
 
-Para enviar este ejercicio y todos los ejercicios futuros, debe [crear un nuevo repositorio](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fnew) de GitHub. El nombre del repositorio puede ser, por ejemplo, el nombre de la aplicación que inicializó con `expo init`. Si decide crear un repositorio privado, agregue al usuario de GitHub [mluukkai](https://github.com/mluukkai) como [colaborador del repositorio](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository). El estado de colaborador solo se utiliza para verificar sus envíos.
+![Módulo 10](../assets/parte-10.png)
+
+Para enviar este ejercicio y todos los ejercicios futuros, el código se ha organizado en este repositorio único. El nombre del repositorio refleja la aplicación *rate-repository-app* desarrollada durante el curso.
 
 Ahora que se creó el repositorio, ejecute `git init` dentro del directorio raíz de su aplicación para asegurarse de que el directorio se inicialice como un repositorio Git. A continuación, para agregar el repositorio creado como la ejecución remota `git remote add origin git@github.com:<YOURGITHUBUSERNAME>/<NAMEOFYOUR_REPOSITORY>.git` (recuerde reemplazar los valores de marcador de posición en el comando). Finalmente, simplemente confirme e inserte sus cambios en el repositorio y ya está.
 

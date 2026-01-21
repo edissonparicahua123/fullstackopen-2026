@@ -7,9 +7,11 @@
 
 En las tareas de esta sección, construiremos un backend de aplicación de blog similar a las tareas en la [sección 4](https://fullstackopen.com/es/part4), que debería ser compatible con el frontend en la [sección 5](https://fullstackopen.com/es/part5) excepto por manejo de errores. También agregaremos varias características al backend que el frontend en la sección 5 no sabrá cómo usar.
 
+![Módulo 13](../assets/parte-13.png)
+
 ## Ejercicio 13.1.
 
-Cree un repositorio de GitHub para la aplicación y cree una nueva aplicación de Heroku o Fly.io para ella, así como una base de datos de Postgres. Como se mencionó [aquí](https://fullstackopen.com/en/part13/using_relational_databases_with_sequelize#application-database), también puedes configurar tu base de datos en otro lugar; en ese caso, la aplicación Fly.io o Heroku no será necesaria.  
+Este módulo abarca la construcción de un backend de aplicación de blog utilizando bases de datos relacionales (PostgreSQL) y Sequelize. La aplicación se despliega en plataformas como Heroku o Fly.io.
 Asegúrese de poder establecer una conexión con la base de datos de la aplicación.
 
 ## Ejercicio 13.2.
