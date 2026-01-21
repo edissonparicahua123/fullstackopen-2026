@@ -8,7 +8,7 @@ Authorization: Bearer ingresareltokenaquí
 
 {
     "title": "Test Previo al Ejercicio 7.9",
-    "author": "Matías",
+    "author": "Edisson",
     "url": "https://fullstackopen.com/es/part7/ejercicios_ampliar_la_lista_de_blogs",
     "likes": 10
 }
@@ -21,8 +21,8 @@ POST http://localhost:3003/api/users
 Content-Type: application/json
 
 {
-    "username": "DereEshkere",
-    "name": "Matías",
+    "username": "UserTest",
+    "name": "Edisson",
     "password": "1e1jdn2n"
 }
 
@@ -31,7 +31,7 @@ POST http://localhost:3003/api/login
 Content-Type: application/json
 
 {
-    "username": "DereEshkere",
+    "username": "UserTest",
     "password": "1e1jdn2n"
 }
 

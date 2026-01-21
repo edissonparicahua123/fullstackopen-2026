@@ -14,8 +14,8 @@ describe("Blog app", () => {
     // Se crea el usuario.
     await request.post("/api/users", {
       data: {
-        username: "Diri",
-        name: "Matías",
+        username: "root",
+        name: "Super User",
         password: "contrafacil",
       },
     });
@@ -46,12 +46,12 @@ describe("Blog app", () => {
   });
 
   test("inicio de sesión exitoso", async ({ page }) => {
-    await iniciarSesion(page, "Diri", "contrafacil");
-    await expect(page.getByText("Matías inició sesión")).toBeVisible();
+    await iniciarSesion(page, "root", "contrafacil");
+    await expect(page.getByText("Super User inició sesión")).toBeVisible();
   });
 
   test("inicio de sesión no exitoso", async ({ page }) => {
-    await iniciarSesion(page, "Diri", "cewwc");
+    await iniciarSesion(page, "root", "cewwc");
 
     // Se selecciona la notificación de error.
     const mensajeDeError = page.locator(".error");
@@ -63,17 +63,17 @@ describe("Blog app", () => {
     await expect(mensajeDeError).toHaveCSS("color", "rgb(255, 0, 0)");
 
     // Confirma que no se muestra el mensaje de inicio de sesión (el "not" niega la condición "toBeVisible").
-    await expect(page.getByText("Matías inició sesión")).not.toBeVisible();
+    await expect(page.getByText("Super User inició sesión")).not.toBeVisible();
   });
 
   describe("al iniciar sesión", () => {
     beforeEach(async ({ page }) => {
-      await iniciarSesion(page, "Diri", "contrafacil");
+      await iniciarSesion(page, "root", "contrafacil");
 
       await crearBlog(
         page,
         "Blog de prueba E2E con Playwright",
-        "Matías",
+        "Autor Test",
         "https://fullstackopen.com/es/part5/pruebas_de_extremo_a_extremo_playwright#ejercicios-5-17-5-23"
       );
     });
@@ -81,14 +81,14 @@ describe("Blog app", () => {
     test("se puede crear un nuevo blog", async ({ page }) => {
       const mensajeDeExito = page.locator(".exito");
       await expect(mensajeDeExito).toHaveText(
-        "Nuevo blog añadido: Blog de prueba E2E con Playwright, por Matías"
+        "Nuevo blog añadido: Blog de prueba E2E con Playwright, por Autor Test"
       );
       await expect(mensajeDeExito).toHaveCSS("border-style", "solid");
       await expect(mensajeDeExito).toHaveCSS("color", "rgb(53, 156, 40)");
 
       await expect(
         page.getByText(
-          "Nuevo blog añadido: Blog de prueba E2E con Playwright, por Matías"
+          "Nuevo blog añadido: Blog de prueba E2E con Playwright, por Autor Test"
         )
       ).toBeVisible();
     });
@@ -155,9 +155,9 @@ describe("Blog app", () => {
       const blogB = "Blog B";
       const blogC = "Blog C";
 
-      await crearBlog(page, "Blog A", "Matías", "http://a.com");
-      await crearBlog(page, "Blog B", "Matías", "http://b.com");
-      await crearBlog(page, "Blog C", "Matías", "http://c.com");
+      await crearBlog(page, "Blog A", "Autor Test", "http://a.com");
+      await crearBlog(page, "Blog B", "Autor Test", "http://b.com");
+      await crearBlog(page, "Blog C", "Autor Test", "http://c.com");
 
       await darLike(page, blogB);
       await darLike(page, blogB);

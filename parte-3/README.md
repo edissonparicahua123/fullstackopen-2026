@@ -1,5 +1,5 @@
 > [!IMPORTANT]   
-> La resolución de TODOS los ejercicios de esta parte, que menciono a continuación, están en el siguiente repositorio: [full-stack-open-parte-3](https://github.com/DiriARG/full-stack-open-parte-3).  
+> La resolución de TODOS los ejercicios de esta parte, que menciono a continuación, están en el siguiente repositorio: [fullstackopen-2026-parte-3](https://github.com/edissonrpc/fullstackopen-2026-parte-3).  
 > - **Backend de la Agenda Telefónica** → Ejercicios 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8*, 3.9, 3.10.  
 > - **Agenda Telefónica Full Stack** → Ejercicio 3.11.  
 > - **Base de datos de línea de comandos** → Ejercicio 3.12.  

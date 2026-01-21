@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> La resolución de **todos los ejercicios de esta parte (del 10.1 al 10.27)** se encuentra en el siguiente repositorio: [rate-repository-app](https://github.com/DiriARG/rate-repository-app).  
+> La resolución de **todos los ejercicios de esta parte (del 10.1 al 10.27)** se encuentra en el siguiente repositorio: [rate-repository-app](https://github.com/edissonrpc/rate-repository-app).  
 > La carpeta llamada **"imagenes"** contiene únicamente las imágenes que se muestran en este archivo README.md.
 
 # Ejercicio 10.1: inicialización de la aplicación

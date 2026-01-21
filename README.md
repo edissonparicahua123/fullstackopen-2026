@@ -6,8 +6,8 @@ En este repositorio, se encuentran mis respuestas a los ejercicios del curso [Fu
 
 ## Desarrollador 👨‍💻:
 
-- **Desarrollador:** Matías Di Risio 👍
-- **GitHub:** [DiriARG](https://github.com/DiriARG)
+- **Desarrollador:** Edisson Ronald Paricahua Calla 👍
+- **GitHub:** [edissonrpc](https://github.com/edissonrpc)
 
 ## Contenidos del curso 📚:
 
@@ -24,7 +24,7 @@ En este repositorio, se encuentran mis respuestas a los ejercicios del curso [Fu
 - [Parte 10: React Native](#parte-10-react-native)
 - [Parte 12: Contenedores](#parte-12-contenedores)
 - [Parte 13: Utilizando bases de datos relacionales](#parte-13-utilizando-bases-de-datos-relacionales)
-- [Certificados del curso](#certificados-del-curso-)
+- [Mi Progreso](#mi-progreso-)
 
 ## Parte 0: Fundamentos de las aplicaciones web:
 
@@ -120,24 +120,6 @@ Las bases de datos relacionales han experimentado desde entonces un nuevo comien
 
 <img src="./imagenes/parte-13.png" alt="Imagen parte 13" width="250">
 
-## Certificados del curso 😁:
+## Mi Progreso 📊:
 
-### Certificado Full Stack (Parte 0 - Parte 7):
-
-<img src="./imagenes/certificado-fullstack.png" alt="Certificado sobre las primeras 7 partes del curso">
-
-### Certificado GraphQL (Parte 8):
-
-<img src="./imagenes/certificado-graphql.png" alt="Certificado del curso sobre GraphQL">
-
-### Certificado TypeScript (Parte 9):
-
-<img src="./imagenes/certificado-typescript.png" alt="Certificado del curso sobre TypeScript">
-
-### Certificado React Native (Parte 10):
-
-<img src="./imagenes/certificado-reactnative.png" alt="Certificado del curso sobre React Native">
-
-### Certificado Contenedores (Parte 12):
-
-<img src="./imagenes/certificado-contenedores.png" alt="Certificado del curso sobre Contenedores">
+> **Nota:** Este repositorio contiene mis soluciones personales a los ejercicios del curso Full Stack Open. Iré actualizando el progreso a medida que avance en el curso.

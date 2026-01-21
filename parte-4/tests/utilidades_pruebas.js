@@ -37,7 +37,7 @@ const usuariosEnBd = async () => {
 // Se usa para poblar la bd antes de las pruebas, teniendo un usario ya existente.
 const usuarioInicial = {
   username: "usuarioInicial",
-  name: "Matías Di Risio",
+  name: "Usuario Test",
   passwordHash: "hashDeEjemplo123",
 };
 

@@ -16,7 +16,7 @@ describe('<BlogFormulario />', () => {
 
     //  El usuario escribe en los campos.
     await usuario.type(inputTitulo, 'Probando el formulario')
-    await usuario.type(inputAutor, 'Matías Di Risio')
+    await usuario.type(inputAutor, 'Autor Test')
     await usuario.type(inputUrl, 'http://ejemplo.com')
 
     //  Se envía el formulario.
@@ -31,7 +31,7 @@ describe('<BlogFormulario />', () => {
     // Se comprueba que los datos coincidan con los valores ingresados.
     expect(datosLlamada).toEqual({
       title: 'Probando el formulario',
-      author: 'Matías Di Risio',
+      author: 'Autor Test',
       url: 'http://ejemplo.com',
     })
   })

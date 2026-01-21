@@ -2,16 +2,16 @@
   "name": "parte-4",
   "version": "1.0.0",
   "description": "",
-  "homepage": "https://github.com/DiriARG/full-stack-open/tree/main#readme",
+  "homepage": "https://github.com/edissonrpc/fullstackopen-2026/tree/main#readme",
   "bugs": {
-    "url": "https://github.com/DiriARG/full-stack-open/issues"
+    "url": "https://github.com/edissonrpc/fullstackopen-2026/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DiriARG/full-stack-open.git#main"
+    "url": "git+https://github.com/edissonrpc/fullstackopen-2026.git#main"
   },
   "license": "MIT",
-  "author": "Matías Di Risio",
+  "author": "Edisson Ronald Paricahua Calla",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
